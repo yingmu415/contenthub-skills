@@ -5,16 +5,16 @@
 ## 安装
 
 ```bash
-npx skills add YourOrg/ContentHub -g
+npx skills add yingmu415/contenthub-skills -g
 ```
 
 ## 配置
 
-使用前需要在 Content Hub 后台配置 API Key，并设置环境变量：
+访问 [https://agent.anyuegroup.com.cn:8000/skills](https://agent.anyuegroup.com.cn:8000/skills) 登录获取 API Key，然后设置环境变量：
 
 ```bash
-export CONTENTHUB_API_KEY=chk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-export CONTENTHUB_HOST=http://your-content-hub-server:5173
+export CONTENTHUB_API_KEY=<你的 API Key>
+export CONTENTHUB_HOST=https://agent.anyuegroup.com.cn:8000
 ```
 
 > API Key 在 Content Hub 的 `.env` 文件中通过 `AGENT_API_KEY` 配置，也可在系统配置页面中动态设置。
